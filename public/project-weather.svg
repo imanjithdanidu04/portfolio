@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#12161C"/>
+  <g stroke="#1D232B" stroke-width="1">
+    <line x1="0" y1="125" x2="800" y2="125"/>
+    <line x1="0" y1="250" x2="800" y2="250"/>
+    <line x1="0" y1="375" x2="800" y2="375"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+  </g>
+  <path d="M300 280 a60 60 0 1 1 5 0 z" fill="none" stroke="#4DD9C4" stroke-width="2"/>
+  <path d="M320 300 L480 300 M340 320 L500 320 M360 340 L460 340" stroke="#FFB84D" stroke-width="2"/>
+  <circle cx="303" cy="220" r="5" fill="#FFB84D"/>
+  <text x="400" y="256" text-anchor="middle" fill="#8B95A1" font-family="monospace" font-size="14">WEATHER MONITOR</text>
+</svg>
